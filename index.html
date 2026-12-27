@@ -67,7 +67,7 @@ main:has(#winter:not([hidden])){max-width:1320px;min-height:0}
 #cards dl div{display:block;padding:.36em 0;line-height:1.22}
 #cards dl div+div{border-top:1px dashed #acd3f1}
 #cards dt,#cards dd,#cards dd a{display:inline;font-size:1em;border:none;padding:0;font-weight:700;overflow-wrap:anywhere}
-#cards dt{color:#205194}#cards dd{color:#20234e}#cards dd a{color:#174fa7}
+#cards dt,#list p .label{color:#cf1020}#cards dd{color:#20234e}#cards dd a{color:#174fa7}
 #cards .date dd{color:#6524a5;font-weight:900}
 #cards .program{display:block;margin:.14em 0 0;color:#282856}
 #list time{align-self:center}
@@ -111,7 +111,7 @@ nav strong{min-width:0;white-space:nowrap}
 <nav hidden><button id="back">‹ Wróć</button><strong></strong><select id="branch" aria-label="Oddział" hidden><option>KOSZALIN</option><option>SZCZECIN</option><option>GDYNIA</option></select></nav>
 <aside id="intro"><h2>WYBIERZ CENTRUM TAŃCA</h2><p>Sprawdź, dokąd i kiedy możesz pojechać na kolonie i zimowiska.</p></aside><div class="menu" id="centres"></div>
 <div class="menu" id="seasons" hidden><button aria-label="LATO 2027"><i></i></button><button aria-label="ZIMOWISKO 2027"><i></i></button></div>
-<aside id="list" hidden><h2>LATO 2027</h2><ul></ul><p>STRONA INTERNETOWA: INFO WKRÓTCE<br>WIEK UCZESTNIKÓW: INFO WKRÓTCE</p></aside><p id="soon" hidden>INFO WKRÓTCE</p>
+<aside id="list" hidden><h2>LATO 2027</h2><ul></ul><p><span class="label">STRONA INTERNETOWA:</span> INFO WKRÓTCE<br><span class="label">WIEK UCZESTNIKÓW:</span> INFO WKRÓTCE</p></aside><p id="soon" hidden>INFO WKRÓTCE</p>
 <aside hidden id="winter" aria-live="polite"><h2></h2><p></p><div id="cards"></div></aside></main>
 <script>
 const names=['WASILEWSKI-FELSKA','GABI','TANMUZ','SZCZEPAN'], unknown='INFO WKRÓTCE',ice='LODOWCOWA PRZYGODA!!! W POGONI ZA ORZESZKIEM',age='6–12 lat',warm='WARMIŃSKO-MAZURSKIE',sea='POMORSKIE';
